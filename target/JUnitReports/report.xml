@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="216.135" tests="2" skipped="0" failures="0" errors="0">
+<testcase classname="Navia Web Ekyc Automation" name="Login with Valid Credentials in URL" time="18.535">
+<system-out><![CDATA[
+Given User Launch Url.......................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Navia Web Ekyc Automation" name="Login with Valid Credentials in Aadhaar and Bank" time="197.356">
+<system-out><![CDATA[
+When User enter mobile number "9597848530" and Navigate to Next Page........passed
+And User click Aadhaar Enter Aadhaar number "926493371769" and click next...passed
+And User Verify Aadhaar Otp.................................................passed
+And User Verify Security pin "160799".......................................passed
+And User enter Pan Card no "FDLPM5138J" and click Next......................passed
+And User click Bank Details Manually........................................passed
+And User enter Bank Account Number "6717624682" and IFSC Code "IDIB000M034" and click Verify & Proceed.passed
+And User Click The Verify and Proceed button................................passed
+]]></system-out>
+</testcase>
+</testsuite>
